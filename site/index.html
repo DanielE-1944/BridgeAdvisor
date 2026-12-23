@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BridgeAdvisor – Bridge Card Play Advisor for Android (Free APK)</title>
+<meta name="description" content="Free bridge card play advisor for Android. Enter your 13 cards and the contract, and see which card gives the best chance, as declarer or defender. English and Hebrew, offline, no ads.">
+<link rel="canonical" href="https://bridgeadvisorai.com/">
+<link rel="alternate" hreflang="en" href="https://bridgeadvisorai.com/">
+<link rel="alternate" hreflang="he" href="https://bridgeadvisorai.com/he/">
+<link rel="alternate" hreflang="x-default" href="https://bridgeadvisorai.com/">
+<meta name="theme-color" content="#0f3d24">
+<link rel="icon" href="/img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/icon-512.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bridgeadvisorai.com/">
+<meta property="og:title" content="BridgeAdvisor – Bridge Card Play Advisor for Android (Free APK)">
+<meta property="og:description" content="Free bridge card play advisor for Android. Enter your 13 cards and the contract, and see which card gives the best chance, as declarer or defender. English and Hebrew, offline, no ads.">
+<meta property="og:image" content="https://bridgeadvisorai.com/img/og.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "BridgeAdvisor", "operatingSystem": "Android 7.0+", "applicationCategory": "GameApplication", "softwareVersion": "1.0", "fileSize": "8.4 MB", "downloadUrl": "https://github.com/DanielE-1944/BridgeAdvisor/releases/download/v1.0/BridgeAdvisor-1.0.apk", "url": "https://bridgeadvisorai.com/", "inLanguage": ["en", "he"], "description": "Free bridge card play advisor for Android. Enter your 13 cards and the contract, and see which card gives the best chance, as declarer or defender. English and Hebrew, offline, no ads.", "image": "https://bridgeadvisorai.com/img/og.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is BridgeAdvisor free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is completely free, with no ads, no in-app purchases and no sign-up."}}, {"@type": "Question", "name": "How does it choose a card?", "acceptedAnswer": {"@type": "Answer", "text": "You see only your own cards and dummy, so the app deals the hidden cards at random up to 100 times, in ways that fit the play so far and what you entered about the bidding. It solves every deal and counts how often each card succeeds."}}, {"@type": "Question", "name": "How accurate is the advice?", "acceptedAnswer": {"@type": "Answer", "text": "It is an estimate, not a guarantee. Each deal is solved as if all the cards were visible (double dummy), which real players cannot do."}}, {"@type": "Question", "name": "Can I use it in a tournament or an online game?", "acceptedAnswer": {"@type": "Answer", "text": "No. Computer help is not allowed in tournaments or in online games against other people. BridgeAdvisor is for practice, study and friendly games where everyone agrees."}}, {"@type": "Question", "name": "Does it help with the bidding?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. You enter the final contract, and the app helps with the play of the cards."}}, {"@type": "Question", "name": "Is it safe to install an APK from outside Google Play?", "acceptedAnswer": {"@type": "Answer", "text": "The APK is published on the app's official GitHub Releases page and signed by the developer. You can confirm the file is genuine with the SHA-256 checksum above."}}, {"@type": "Question", "name": "Which phones does it run on?", "acceptedAnswer": {"@type": "Answer", "text": "Any Android phone with Android 7.0 or newer. There is no iPhone version yet."}}, {"@type": "Question", "name": "How do I update to a new version?", "acceptedAnswer": {"@type": "Answer", "text": "Download the new APK from this page and install it over the old one."}}]}</script>
+<style>
+:root{--felt:#185a3a;--felt2:#0f3d24;--text:#f3f7f4;--muted:#bdd5c7;--gold:#e8c468;--panel:rgba(0,0,0,.22)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6;
+ background:var(--felt2) radial-gradient(ellipse 120% 60% at 50% 0,var(--felt),var(--felt2) 70%) no-repeat}
+a{color:var(--gold)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;justify-content:space-between;padding:16px 0;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-weight:800;font-size:1.25rem}
+.brand img{width:40px;height:40px;border-radius:10px}
+.brand span{color:var(--gold)}
+nav{display:flex;align-items:center;gap:18px;font-size:.95rem}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--text)}
+nav .lang{border:1px solid var(--muted);border-radius:8px;padding:4px 12px;color:var(--text)}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding:40px 0 30px}
+h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.15;margin:0 0 16px}
+.lead{font-size:1.12rem;color:var(--muted);margin:0 0 26px;max-width:560px}
+.dl{display:inline-flex;align-items:center;gap:12px;background:var(--gold);color:#1d1d1d;text-decoration:none;font-weight:800;
+ font-size:1.15rem;padding:15px 26px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.dl:hover{filter:brightness(1.06)}
+.dl small{font-weight:600;opacity:.7}
+.dl svg{width:22px;height:22px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin:16px 0 0;padding:0;list-style:none;color:var(--muted);font-size:.9rem}
+.phone{justify-self:center;width:270px;border-radius:30px;padding:10px;background:#111;box-shadow:0 20px 50px rgba(0,0,0,.45)}
+.phone img{display:block;width:100%;border-radius:22px}
+section{padding:36px 0}
+h2{font-size:1.6rem;margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{background:var(--panel);border-radius:14px;padding:18px}
+.card .ic{font-size:1.7rem;line-height:1.2;color:var(--gold)}
+.card h3{margin:6px 0 4px;font-size:1.05rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:s}
+.steps .card{position:relative;padding-top:48px}
+.steps .card::before{counter-increment:s;content:counter(s);position:absolute;top:14px;inset-inline-start:18px;width:28px;height:28px;
+ border-radius:50%;background:var(--gold);color:#222;font-weight:800;display:flex;align-items:center;justify-content:center}
+ol.inst{margin:0;padding-inline-start:22px}
+ol.inst li{margin:6px 0}
+code{background:rgba(0,0,0,.3);padding:2px 6px;border-radius:5px;font-size:.9em}
+.sha{background:var(--panel);border-radius:14px;padding:16px 18px;margin-top:18px}
+.sha h3{margin:0 0 6px;font-size:1rem}
+.sha p{margin:4px 0;color:var(--muted);font-size:.92rem}
+.hash{display:block;direction:ltr;text-align:left;word-break:break-all;font-family:ui-monospace,Consolas,monospace;font-size:.85rem;
+ background:rgba(0,0,0,.35);padding:10px;border-radius:8px;margin:6px 0;color:var(--text)}
+details{background:var(--panel);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}
+details p{margin:8px 0 0;color:var(--muted)}
+.disclaimer{background:rgba(224,82,82,.14);border-inline-start:4px solid #e05252;border-radius:10px;padding:12px 16px;color:var(--text)}
+footer{padding:30px 0 40px;color:var(--muted);font-size:.9rem;text-align:center}
+footer a{color:var(--muted)}
+@media(max-width:800px){.hero{grid-template-columns:1fr;text-align:center}.lead{margin-inline:auto}.meta{justify-content:center}
+ .grid,.steps{grid-template-columns:1fr}nav a:not(.lang){display:none}.phone{width:240px}}
+.phone img{background:#103d25;padding:14px 4px 16px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="brand" href="/"><img src="/img/icon.svg" alt="" width="40" height="40"><bdi dir="ltr">Bridge<span>Advisor</span></bdi></a>
+  <nav>
+    <a href="#features">Features</a>
+    <a href="#install">Install</a>
+    <a href="#faq">FAQ</a>
+    <a class="lang" href="/he/" hreflang="he" lang="he" title="Hebrew">עברית</a>
+  </nav>
+</header>
+
+<main>
+<div class="hero">
+  <div>
+    <h1>The best card,<br>trick by trick.</h1>
+    <p class="lead">BridgeAdvisor is a bridge card play advisor for Android. Enter your 13 cards and the contract, tap the cards as they are played, and see which card gives you the best chance to make the contract, or to defeat it.</p>
+    <a class="dl" href="https://github.com/DanielE-1944/BridgeAdvisor/releases/download/v1.0/BridgeAdvisor-1.0.apk" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>Download for Android <small>APK</small></a>
+    <ul class="meta"><li>Version 1.0</li><li>8.4 MB</li><li>Android 7.0+</li><li>Free · No ads</li></ul>
+  </div>
+  <div class="phone"><img src="/img/screenshot-en.png" width="274" height="510" style="height:auto" alt="BridgeAdvisor app: the first trick of a 3NT contract, with the cards still in play"></div>
+</div>
+
+<section id="features">
+  <h2>What it does</h2>
+  <div class="grid"><div class="card"><div class="ic" aria-hidden="true">♠&#xFE0E;</div><h3>Declarer or defender</h3><p>Choose your side. The app aims to make the contract, or to defeat it.</p></div><div class="card"><div class="ic" aria-hidden="true">♥&#xFE0E;</div><h3>A chance for every card</h3><p>See how often each card succeeds, and how many tricks it takes on average.</p></div><div class="card"><div class="ic" aria-hidden="true">♦&#xFE0E;</div><h3>Uses the bidding</h3><p>Add what the bidding told you, such as points and suit lengths, for better advice.</p></div><div class="card"><div class="ic" aria-hidden="true">♣&#xFE0E;</div><h3>Full deal analysis</h3><p>Know all four hands? See the tricks for every contract, the best opening lead and the play of all 13 tricks.</p></div><div class="card"><div class="ic" aria-hidden="true">Aא&#xFE0E;</div><h3>English and Hebrew</h3><p>Switch language inside the app with one tap.</p></div><div class="card"><div class="ic" aria-hidden="true">✓&#xFE0E;</div><h3>Offline and private</h3><p>No internet, no sign-up, no ads and no tracking.</p></div></div>
+</section>
+
+<section>
+  <h2>How it works</h2>
+  <div class="steps"><div class="card"><h3>Enter your hand</h3><p>Tap your 13 cards and choose the contract and your seat.</p></div><div class="card"><h3>Follow the play</h3><p>Tap each card as it is played. Dummy goes in after the opening lead.</p></div><div class="card"><h3>Get advice</h3><p>On your turn, the recommended card is marked in gold.</p></div></div>
+</section>
+
+<section id="install">
+  <h2>How to install</h2>
+  <ol class="inst"><li>Tap <b>Download for Android</b> on your phone.</li><li>Open the downloaded file <code dir="ltr">BridgeAdvisor-1.0.apk</code>.</li><li>If asked, allow <b>Install unknown apps</b> for your browser or file manager.</li><li>Tap <b>Install</b>, then <b>Open</b>.</li></ol>
+  <div class="sha">
+    <h3>Verify the file (optional)</h3>
+    <p>The SHA-256 checksum of BridgeAdvisor-1.0.apk:</p>
+    <code class="hash">3BD03E3B1C37ACEC3009D8CC70C5D0F4C2C8EEF4CF447FD41D3DA8B263C5D9B2</code>
+    <p>On Windows, check it in PowerShell:</p>
+    <code class="hash">Get-FileHash BridgeAdvisor-1.0.apk</code>
+  </div>
+</section>
+
+<section id="faq">
+  <h2>Frequently asked questions</h2>
+  <details><summary>Is BridgeAdvisor free?</summary><p>Yes. It is completely free, with no ads, no in-app purchases and no sign-up.</p></details><details><summary>How does it choose a card?</summary><p>You see only your own cards and dummy, so the app deals the hidden cards at random up to 100 times, in ways that fit the play so far and what you entered about the bidding. It solves every deal and counts how often each card succeeds.</p></details><details><summary>How accurate is the advice?</summary><p>It is an estimate, not a guarantee. Each deal is solved as if all the cards were visible (double dummy), which real players cannot do.</p></details><details><summary>Can I use it in a tournament or an online game?</summary><p>No. Computer help is not allowed in tournaments or in online games against other people. BridgeAdvisor is for practice, study and friendly games where everyone agrees.</p></details><details><summary>Does it help with the bidding?</summary><p>Not yet. You enter the final contract, and the app helps with the play of the cards.</p></details><details><summary>Is it safe to install an APK from outside Google Play?</summary><p>The APK is published on the app's official GitHub Releases page and signed by the developer. You can confirm the file is genuine with the SHA-256 checksum above.</p></details><details><summary>Which phones does it run on?</summary><p>Any Android phone with Android 7.0 or newer. There is no iPhone version yet.</p></details><details><summary>How do I update to a new version?</summary><p>Download the new APK from this page and install it over the old one.</p></details>
+</section>
+
+<p class="disclaimer">BridgeAdvisor is a study tool. Please do not use it in tournaments or in online games against other people.</p>
+</main>
+
+<footer>
+  <p><a href="https://github.com/DanielE-1944/BridgeAdvisor">BridgeAdvisor on GitHub</a> · <bdi dir="ltr">BridgeAdvisor 1.0</bdi> · <bdi dir="ltr">© 2026</bdi></p>
+  <p>Double dummy analysis by <a href="https://github.com/dds-bridge/dds">DDS</a>, the open-source solver by Bo Haglund and Soren Hein (Apache License 2.0).</p>
+</footer>
+</div>
+</body>
+</html>
